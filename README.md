@@ -1,133 +1,176 @@
-# Haider Beg
+<!-- Banner -->
+<div align="center">
 
-### Software Developer · Systems & Infrastructure · Full-Stack Development
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Haider%20Beg&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Systems%20%26%20Infrastructure%20%C2%B7%20Full-Stack&descSize=17&descAlignY=60" alt="Haider Beg banner" />
 
-<p align="left">
-  <a href="https://muhammadbegportfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/haider-beg/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:haiderali.beg@outlook.com">
-    <img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-0F172A?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
-  </a>
-</p>
+<a href="https://muhammadbegportfolio.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=CS+graduate+%40+University+of+North+Texas;I+like+knowing+how+things+work%2C+top+to+bottom;Full-stack+apps+%C2%B7+Systems+in+C+%C2%B7+Self-hosted+Linux;Open+to+new-grad+software+roles" alt="Typing animation" />
+</a>
 
----
+<br/>
 
-## `01` / About Me
+<a href="https://muhammadbegportfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/haider-beg/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:haiderali.beg@outlook.com"><img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-0F172A?style=for-the-badge&logo=microsoftoutlook&logoColor=white" /></a>
 
-I'm a Computer Science graduate from the **University of North Texas** with an interest in building practical software, understanding systems, and solving technical problems.
+<img src="https://komarev.com/ghpvc/?username=haideralibeg&label=Profile%20views&color=2563EB&style=flat-square" alt="Profile views" />
 
-My work spans full-stack development, systems programming, cloud technologies, and data-driven applications. Outside of software, I enjoy building custom PCs, experimenting with hardware, and maintaining my own Linux homelab.
-
-I like understanding how things work, from the application layer all the way down to the hardware running it.
-
-- 🎓 B.S. Computer Science — University of North Texas, December 2026
-- 💻 Interested in software engineering, systems, and infrastructure
-- 🖥️ Built and sold 20+ custom PCs
-- 🐧 Running a self-hosted Linux homelab
-- 🚀 Always exploring something new
+</div>
 
 ---
 
-## `02` / Featured Projects
+## 👋 About Me
 
-### Focal — Immersive Reading Experience
+I'm a **Computer Science graduate from the University of North Texas** (B.S., December 2026) who likes building practical software and understanding the systems underneath it, from the application layer down to the hardware.
 
-A browser-based reading application designed to improve focus and reading efficiency.
+My work spans **full-stack web apps, systems programming in C, iOS development, and self-hosted Linux infrastructure**. Away from the keyboard I build custom PCs and run my own homelab.
 
-- Supports EPUB, PDF, DOCX, and text documents.
-- Implements RSVP reading with one- and three-word playback.
-- Customizable reading speeds, themes, and chapter navigation.
-- Uses IndexedDB for private, local document and progress storage.
+|  |  |
+|---|---|
+| 🎓 **Education** | B.S. Computer Science, University of North Texas |
+| 🛠️ **Focus** | Software engineering · Systems · Infrastructure |
+| 🖥️ **Hardware** | Built and sold **20+ custom PCs** at ~45% average margins |
+| 🐧 **Homelab** | Self-hosted Ubuntu Server running Docker, Jellyfin, Tailscale |
+| 📍 **Based in** | Frisco, TX |
 
-**Stack:** React · IndexedDB · JavaScript · Vercel
+---
 
-[↗ Live Application](https://focal-hazel.vercel.app/) · [↗ Portfolio](https://muhammadbegportfolio.vercel.app/)
+## 🚀 Featured Projects
 
-### Talkr — iOS Messaging Platform
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A collaborative iOS capstone project developed for an external sponsor.
+### 📖 [Focal](https://focal-hazel.vercel.app/)
+**Immersive reading web app**
 
-- Working on real-time messaging and media communication.
-- Authentication, message persistence, and privacy controls.
-- UI wireframes and interaction flows following Apple's Human Interface Guidelines.
+A browser-based reader built to improve focus and reading speed.
 
-**Stack:** Swift · iOS · Xcode
+- EPUB, PDF, DOCX and plain-text imports parsed into chapters
+- RSVP playback (one- and three-word) with highlighted focal letters
+- Adjustable speed, themes and chapter navigation
+- Fully local: books and progress stored in **IndexedDB**, no accounts
 
-### Linux Homelab & Media Server
+`React` `JavaScript` `IndexedDB` `Vercel`
 
-Repurposed legacy desktop hardware into a self-hosted Linux server.
+[**🔗 Live app**](https://focal-hazel.vercel.app/)
 
-- Configured headless Ubuntu Server and remote SSH administration.
-- Deployed containerized applications using Docker and CasaOS.
-- Configured Jellyfin for personal media streaming.
-- Implemented Tailscale remote access and Samba network file sharing.
-- Managed persistent storage, permissions, backups, and container troubleshooting.
+</td>
+<td width="50%" valign="top">
 
-**Stack:** Ubuntu Server · Docker · CasaOS · Jellyfin · Tailscale · Samba
+### 💬 Talkr
+**iOS messaging platform (capstone)**
 
-### Other Projects
+Built with a team for an external sponsor, Insple LLC.
 
-| Project | Description | Technologies |
+- Real-time chat, media sharing and voice/video communication
+- Authentication, local message persistence and privacy controls
+- Wireframes and flows following Apple's Human Interface Guidelines
+
+`Swift` `iOS` `Xcode`
+
+*In active development*
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🐧 Linux Homelab & Media Server
+**Legacy hardware turned self-hosted server**
+
+- Headless Ubuntu Server with remote SSH administration
+- Containerized apps via **Docker** and **CasaOS**
+- **Jellyfin** media streaming, reachable securely through **Tailscale**
+- Samba file sharing, permissions, persistent storage and backups
+- Debugged container failures and database migration conflicts from logs
+
+`Ubuntu Server` `Docker` `CasaOS` `Jellyfin` `Tailscale` `Samba`
+
+</td>
+<td width="50%" valign="top">
+
+### 🍳 AI Recipe Generator
+**Full-stack generative AI app**
+
+Generates recipes from the ingredients you already have.
+
+- Generative AI API integration
+- Deployed on **AWS Amplify** with CI/CD, SSL, global CDN and IAM-secured config
+
+`TypeScript` `AWS Amplify` `Generative AI`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧩 More projects</b></summary>
+<br/>
+
+| Project | What it does | Tech |
 |---|---|---|
-| Language Parsers | Recursive descent and LR-table parsing implementations | C |
-| AI Recipe Generator | Ingredient-based recipe generation with cloud deployment | TypeScript, AWS Amplify |
-| Dow Jones Forecasting | Financial time-series forecasting using ARIMA | R, Statistics |
-| Custom Unix Shell | Interactive and batch shell with process management | C, POSIX |
+| **Recursive Descent & LR Parser** | Tokenizes and parses a custom language into a parse tree with structured syntax errors, plus an LR-table parser handling operator precedence and left recursion | `C` `Compiler Theory` |
+| **Custom Unix Shell** | Interactive and batch shell with process creation via `fork()` / `exec()` and built-in commands using POSIX system calls | `C` `POSIX` |
+| **Dow Jones Forecasting** | Time-series forecasting with ARIMA, stationarity testing, seasonal decomposition, ACF/PACF analysis and residual diagnostics | `R` `Statistics` |
+
+</details>
 
 ---
 
-## `03` / Technical Stack
+## 🧰 Tech Stack
 
-**Languages**
+<div align="center">
 
-![Java](https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-0F172A?style=flat-square&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-0F172A?style=flat-square&logo=cplusplus&logoColor=00599C)
-![Swift](https://img.shields.io/badge/Swift-0F172A?style=flat-square&logo=swift&logoColor=F05138)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![R](https://img.shields.io/badge/R-0F172A?style=flat-square&logo=r&logoColor=276DC3)
-![SQL](https://img.shields.io/badge/SQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1)
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,swift,ts,js,r,html,css&theme=dark" alt="Languages" />
+<br/>
+<img src="https://skillicons.dev/icons?i=react,aws,docker,linux,ubuntu,git,github,vercel,bootstrap,xcode&theme=dark" alt="Tools" />
 
-**Development & Infrastructure**
+</div>
 
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB)
-![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=2496ED)
-![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=flat-square&logo=vercel&logoColor=white)
-![Linux Server](https://img.shields.io/badge/Ubuntu_Server-0F172A?style=flat-square&logo=ubuntu&logoColor=E95420)
+<details>
+<summary><b>Full breakdown</b></summary>
+<br/>
+
+- **Languages:** Java, Python, C, C++, Swift, TypeScript, JavaScript, R, SQL, HTML, CSS
+- **Frameworks & tools:** React, IndexedDB, Bootstrap, Git/GitHub, Xcode, iOS SDK
+- **Cloud & infrastructure:** AWS Amplify, Vercel, Docker, Linux/Unix (Ubuntu Server), Tailscale, CI/CD pipelines, virtual machines
+- **Concepts:** OOP, data structures & algorithms, compiler design & parsing, systems programming, cloud deployment, mobile development, time-series analysis
+
+</details>
 
 ---
 
-## `04` / Beyond the Code
+## 📊 GitHub Stats
 
-When I'm not writing code, I'm probably:
+<div align="center">
 
-- 🖥️ Building and troubleshooting custom PCs.
-- 🐧 Experimenting with Linux, Docker, and self-hosted services.
-- 🚗 Exploring automotive technology and design.
-- 🎮 Gaming or working on my next tech project.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=haideralibeg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=2563EB&icon_color=2563EB" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haideralibeg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=2563EB" alt="Top languages" />
 
-I enjoy understanding the entire picture — not just the software, but the systems and hardware behind it.
+</div>
 
 ---
 
-## `05` / Let's Connect
+## 🌱 Beyond the Code
 
-Interested in my work, have a question, or want to collaborate?
+- 🖥️ Building and troubleshooting custom PCs
+- 🐧 Experimenting with Linux, Docker and self-hosted services
+- 🚗 Exploring automotive technology and design
+- 🎮 Gaming, or working on the next tech project
+
+---
+
+## 🤝 Let's Connect
+
+Interested in my work, have a question, or want to collaborate? I'm happy to chat.
+
+<div align="center">
 
 **[Portfolio](https://muhammadbegportfolio.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/haider-beg/)** · **[Email](mailto:haiderali.beg@outlook.com)**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer" alt="footer" />
 
-<p align="center">
-  <sub>Designed & built with curiosity. Always learning, always building.</sub>
-</p>
+<sub>Designed & built with curiosity. Always learning, always building.</sub>
+
+</div>
