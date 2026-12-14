@@ -1,10 +1,11 @@
 <!-- Banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Haider%20Beg&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Systems%20%26%20Infrastructure%20%C2%B7%20Full-Stack&descSize=17&descAlignY=60" alt="Haider Beg banner" />
+<h1>Haider Beg</h1>
+<h3>Software Developer · Systems &amp; Infrastructure · Full-Stack</h3>
 
 <a href="https://muhammadbegportfolio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=CS+graduate+%40+University+of+North+Texas;I+like+knowing+how+things+work%2C+top+to+bottom;Full-stack+apps+%C2%B7+Systems+in+C+%C2%B7+Self-hosted+Linux;Open+to+new-grad+software+roles" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=2563EB&center=true&vCenter=true&width=640&lines=Computer+Science+graduate+%40+UNT;Full-stack+apps+%C2%B7+Systems+in+C+%C2%B7+Self-hosted+Linux;Open+to+new-grad+software+roles" alt="Typing animation" />
 </a>
 
 <br/>
@@ -168,8 +169,6 @@ Interested in my work, have a question, or want to collaborate? I'm happy to cha
 <div align="center">
 
 **[Portfolio](https://muhammadbegportfolio.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/haider-beg/)** · **[Email](mailto:haiderali.beg@outlook.com)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer" alt="footer" />
 
 <sub>Designed & built with curiosity. Always learning, always building.</sub>
 
