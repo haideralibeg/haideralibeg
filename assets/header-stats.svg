@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="38" viewBox="0 0 860 38" fill="none">
+  <rect x="0" y="5" width="28" height="28" rx="7" fill="#0F172A" stroke="#1E293B"/>
+  <g transform="translate(6, 11) scale(0.67)" stroke="#60A5FA" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M3 12h4l3-7 4 14 3-7h4"/>
+  </g>
+  <text x="40" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#3B82F6">04</text>
+  <text x="64" y="24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9" letter-spacing="-0.3">GitHub Activity</text>
+  <line x1="0" y1="37" x2="860" y2="37" stroke="#1E293B" stroke-width="1"/>
+  <text x="860" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B" letter-spacing="0.4">METRICS &amp; LANGUAGES</text>
+</svg>
